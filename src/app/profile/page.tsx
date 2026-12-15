@@ -1,8 +1,8 @@
 import { headers } from 'next/headers'
 import { redirect } from 'next/navigation'
-import { auth } from '../../../lib/auth'
-import { ProfileForm } from '../../../components/ProfileForm'
-import { createApplicationRepository, getApplicationStorageMode } from '../../../db/application-repository'
+import { auth } from '../../lib/auth'
+import { ProfileForm } from '../../components/ProfileForm'
+import { createApplicationRepository, getApplicationStorageMode } from '../../db/application-repository'
 
 export default async function ProfilePage() {
   const session = await auth.api.getSession({ headers: await headers() })
